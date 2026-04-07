@@ -1,0 +1,21 @@
+body{
+    background-color: bisque;
+    
+
+}
+.header{
+    color:brown; 
+    font-size: 200px;
+    background-image: url(https://img.chilango.com/2023/02/cafés-de-gatos-cdmx.jpg);
+    padding: 60px 20px;
+}
+
+.content{
+     border-color: brown;
+    text-align: justify;
+    border-style: groove;
+}
+.s2{
+    color:brown; 
+    font-size: 80px;
+}
