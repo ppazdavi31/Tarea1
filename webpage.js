@@ -12,6 +12,15 @@ function traduce(){
         parrafo.innerHTML ="Un cat café (猫カフェ) es un establecimiento público donde los clientes pueden jugar con gatos u observarlos. Por lo general, sirve café o té, y algunos también cuentan con un área de lectura. Los clientes pagan una cuota de entrada, normalmente por un periodo de tiempo específico.";
     }
 
+    parrafo = document.getElementById("where");
+
+    if (cont % 2 === 0){
+        parrafo.innerHTML ="Where to visit";
+    }
+    else{
+        parrafo.innerHTML ="A donde ir";
+    }
+
     parrafo = document.getElementById("other");
 
     if (cont % 2 === 0){
@@ -71,6 +80,6 @@ function surpriseCat(){
     audio.play();
 
     setTimeout(() => {
-        img.style.display = "none";
+        cat.style.display = "none";
     }, 2000); // 2000 ms = 2 segundos
 }
